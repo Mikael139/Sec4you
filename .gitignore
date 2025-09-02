@@ -1,0 +1,51 @@
+### Arquivos de build ###
+target/
+build/
+out/
+
+### Maven Wrapper ###
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Logs ###
+*.log
+
+### Arquivos de sistema ###
+.DS_Store
+Thumbs.db
+
+### Eclipse / STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+*.swp
+*.swo
+
+application-*.properties
+application-*.yml
+
+firebase-*.json
+*.firebase.json
+*.serviceaccount.json
